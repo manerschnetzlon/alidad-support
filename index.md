@@ -57,6 +57,7 @@ Alidad Premium est un achat unique, sans abonnement. Il débloque :
 - les postures illimitées, du catalogue ou créées par vous ;
 - votre plan : date cible, rythme nécessaire et dates des étapes ;
 - la projection de votre rythme sur le graphique ;
+- le portrait de votre pratique: ce que vous pratiquez le plus, et chaque séance retrouvée dans votre calendrier ;
 - l'export et l'import de sauvegardes.
 
 ### J'ai changé d'iPhone : comment retrouver Premium ?
