@@ -57,6 +57,7 @@ Alidad Premium is a one-time purchase, with no subscription. It unlocks:
 - unlimited postures, from the catalog or created by you;
 - your plan: target date, pace needed and step dates;
 - the projection of your pace on the chart;
+- a portrait of your practice: what you practice most, and every session in your calendar;
 - backup export and import.
 
 ### I changed iPhone: how do I get Premium back?
