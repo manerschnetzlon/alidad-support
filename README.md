@@ -1,2 +1,2 @@
 # alidad-support
-Information and support for Alidad app
+Support and privacy policy for the Alidad app (French and English).

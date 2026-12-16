@@ -1,0 +1,13 @@
+title: Alidad
+description: Assistance et politique de confidentialité d'Alidad
+
+url: "https://manerschnetzlon.github.io"
+baseurl: "/alidad-support"
+
+contact_email: "signatures-soyeux.7u@icloud.com"
+
+markdown: kramdown
+permalink: pretty
+
+plugins:
+  - jekyll-relative-links

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: 'fr' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFF9F6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+
+  <title>{{ page.title }} · Alidad</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+
+  <link rel="icon" href="{{ '/assets/AppIcon.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/AppIcon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+
+<body>
+  <div class="site-container">
+
+    <header class="site-header">
+      <a class="brand" href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
+        <img
+          class="brand-icon"
+          src="{{ '/assets/AppIcon.png' | relative_url }}"
+          alt="{% if page.lang == 'en' %}Alidad logo{% else %}Logo Alidad{% endif %}"
+        >
+        <span class="brand-text">
+          <span class="brand-name">ALIDAD</span>
+          <span class="brand-subtitle">{% if page.lang == 'en' %}FLEXIBILITY TRACKER{% else %}SUIVI DE SOUPLESSE{% endif %}</span>
+        </span>
+      </a>
+
+      <nav class="language-switch" aria-label="Language / Langue">
+        {% if page.lang == "en" %}
+          <a href="{% if page.page_key == 'privacy' %}{{ '/privacy.html' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" hreflang="fr" lang="fr">FR</a>
+          <span class="language-separator">/</span>
+          <span class="active" aria-current="true">EN</span>
+        {% else %}
+          <span class="active" aria-current="true">FR</span>
+          <span class="language-separator">/</span>
+          <a href="{% if page.page_key == 'privacy' %}{{ '/en/privacy.html' | relative_url }}{% else %}{{ '/en/' | relative_url }}{% endif %}" hreflang="en" lang="en">EN</a>
+        {% endif %}
+      </nav>
+    </header>
+
+    <div class="site-layout">
+
+      <aside class="sidebar">
+        <nav class="main-nav">
+          {% if page.lang == "en" %}
+            <a href="{{ '/en/' | relative_url }}"
+               class="{% if page.page_key == 'home' %}active{% endif %}">
+              Support
+            </a>
+
+            <a href="{{ '/en/privacy.html' | relative_url }}"
+               class="{% if page.page_key == 'privacy' %}active{% endif %}">
+              Privacy policy
+            </a>
+
+            <a href="mailto:signatures-soyeux.7u@icloud.com">
+              Contact
+            </a>
+          {% else %}
+            <a href="{{ '/' | relative_url }}"
+               class="{% if page.page_key == 'home' %}active{% endif %}">
+              Assistance
+            </a>
+
+            <a href="{{ '/privacy.html' | relative_url }}"
+               class="{% if page.page_key == 'privacy' %}active{% endif %}">
+              Confidentialité
+            </a>
+
+            <a href="mailto:signatures-soyeux.7u@icloud.com">
+              Contact
+            </a>
+          {% endif %}
+        </nav>
+      </aside>
+
+      <main class="content">
+        {{ content }}
+      </main>
+
+    </div>
+
+    <footer class="site-footer">
+      <span>© 2026 Alidad</span>
+      <span>Made by Maner with ❤️</span>
+    </footer>
+
+  </div>
+</body>
+</html>
